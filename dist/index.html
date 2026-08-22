@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>React App via Node.js</title>
+</head>
+<body>
+  <!-- Reactが画面を描画する土台 -->
+  <div id="root"></div>
+
+  <!-- 
+    ※注意: 本来はReactのJSXファイルをビルドしたJavaScriptファイルをここに読み込みます。
+    現状は、Node.jsサーバーがHTMLを正しく返せるか確認するため、テスト文字を入れておきます。
+  -->
+  <script>
+    document.getElementById('root').innerHTML = `
+      <div style="font-family: sans-serif; padding: 20px;">
+        <h2>Reactの画面（置き換え成功！）</h2>
+        <p>サーバー側の擬似表示の代わりに、このHTML（dist/index.html）が表示されています。</p>
+      </div>
+    `;
+  </script>
+</body>
+</html>
